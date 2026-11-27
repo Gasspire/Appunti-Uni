@@ -7,3 +7,5 @@ Cosa vuol dire containerizzare un software?
 Si definisce la docker image su Dockerfile che ci dice come installare e cosa installare le dipendenze del nostro software. Si crea dunque la docker image che ci permetterà di installare il nostro software in qualunque altra macchina che abbia docker. 
 
 Creata l'immagine si possono istanziare più container.
+Il container di base viene istanziato identico all'immagine. Dentro un container, dunque, non è ideale inserire storage persistente salvo utilizzare dei Volume.
+
