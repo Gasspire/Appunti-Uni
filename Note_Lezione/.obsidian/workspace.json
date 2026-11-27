@@ -41,10 +41,12 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Esplora risorse"
+              "title": "Esplora file"
             }
           },
           {
@@ -81,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "ef28891cbf7abd2b",
@@ -169,13 +172,13 @@
             }
           },
           {
-            "id": "e39e2d3d1a1c6915",
+            "id": "dd477d719434d3a0",
             "type": "leaf",
             "state": {
-              "type": "review-queue-list-view",
+              "type": "antigravity-hub-view",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "review-queue-list-view"
+              "icon": "sparkles",
+              "title": "Antigravity hub"
             }
           }
         ],
@@ -183,31 +186,30 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 444.22222900390625
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Apri selezione rapida": false,
-      "daily-notes:Apri nota del giorno": false,
+      "switcher:Apri selettore rapido": false,
+      "daily-notes:Apri nota giornaliera": false,
       "graph:Apri vista grafo": false,
       "canvas:Crea nuova lavagna": false,
       "templates:Inserisci modello": false,
       "command-palette:Apri riquadro comandi": false,
       "bases:Crea nuova Base": false,
-      "tasknotes:Open mini calendar view": false,
-      "tasknotes:Open calendar view": false,
-      "tasknotes:Open tasks view": false,
-      "tasknotes:Open agenda view": false,
-      "tasknotes:Open Kanban board": false,
-      "tasknotes:Open Pomodoro timer": false,
-      "tasknotes:Open Pomodoro statistics": false,
-      "tasknotes:Create new task": false,
-      "obsidian-spaced-repetition:Rivisita schede": false
+      "antigravity:Antigravity": false
     }
   },
   "active": "db14621181c3292b",
   "lastOpenFiles": [
+    "Embedded/Immagini/Pasted image 20261127113907.png",
+    "Embedded/Immagini/Pasted image 20261127113842.png",
+    "Embedded/Immagini/Pasted image 20261127113841.png",
+    "Embedded/Immagini/Pasted image 20261127113728.png",
+    "Embedded/Immagini/Pasted image 20261127113154.png",
+    "Embedded/Immagini/Pasted image 20261127112911.png",
+    "Embedded/Immagini/Pasted image 20261127112321.png",
+    "Embedded/Immagini/Pasted image 20261127112217.png",
     "Quality/Lezione 6.md",
     "Embedded/Lezione 11.md",
     "Quality/Lezione 5.md",
@@ -220,13 +222,6 @@
     "IoT/Immagini/Pasted image 20261110182003.png",
     "IoT/Immagini/Pasted image 20261110182000.png",
     "IoT/Immagini/Pasted image 20261110180716.png",
-    "IoT/Immagini/Pasted image 20261110180600.png",
-    "IoT/Immagini/Pasted image 20261110180452.png",
-    "IoT/Immagini/Pasted image 20261110180229.png",
-    "IoT/Immagini/Pasted image 20261110180031.png",
-    "IoT/Immagini/Pasted image 20261110175843.png",
-    "IoT/Immagini/Pasted image 20261110175729.png",
-    "IoT/Immagini/Pasted image 20261110173908.png",
     "Inglese/1 - Present Time.md",
     "Embedded/Lezione 5.md",
     "Embedded/Lezione 4.md"

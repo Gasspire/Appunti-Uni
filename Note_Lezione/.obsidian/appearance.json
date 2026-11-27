@@ -2,5 +2,6 @@
   "accentColor": "",
   "cssTheme": "Willemstad",
   "baseFontSize": 16,
-  "theme": "moonstone"
+  "theme": "moonstone",
+  "showRibbon": true
 }
