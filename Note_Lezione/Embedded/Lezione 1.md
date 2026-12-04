@@ -22,6 +22,7 @@ STM32F401RE f4 è la famiglia, 01 quantità di memoria il resto è il package ci
 ![[Pasted image 20261002113659.png]]
 
 Micro Controller Unit
+![[Pasted image 20261204123923.png|364]]
 
 **Come si programmano le periferiche?**
 **C'è una zona di memoria per le periferiche al di fuori di quelle standard**. Ogni indirizzo di memoria rappresenta una periferica su cui posso "scrivere il programma". I **Special Function Registers sono registri hardware e ognuno ha funzioni diverse nel microcontrollore.**
